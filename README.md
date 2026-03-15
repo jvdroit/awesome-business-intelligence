@@ -127,6 +127,7 @@ A curated list of awesome BI tools.
   - Open Source  
     - [Knowledge Repo](https://github.com/airbnb/knowledge-repo) by Airbnb  
     - [openKB](https://github.com/mrvautin/openKB)
+ - [querybear.com](https://querybear.com) - Ask your data anything – with persistent memory, schema learning, and more.
 
 
 
